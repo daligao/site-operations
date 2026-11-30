@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-30",
+  "sites": [
+    {
+      "url": "https://chinesefortunetools.online/",
+      "status": 200,
+      "title": "2027 Year of the Goat \u2014 Chinese Zodiac Fortune & Feng Shui Guide",
+      "issues": [],
+      "sitemap": {
+        "ok": true,
+        "count": 162
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesefortunetools.online/2027/tiger/august/",
+          "https://chinesefortunetools.online/2027/dog/december/",
+          "https://chinesefortunetools.online/2027/snake/august/",
+          "https://chinesefortunetools.online/2027/rabbit/july/",
+          "https://chinesefortunetools.online/2027/horse/july/",
+          "https://chinesefortunetools.online/2027/dragon/september/",
+          "https://chinesefortunetools.online/learn/five-elements-in-chinese-culture/",
+          "https://chinesefortunetools.online/2027/rabbit/june/",
+          "https://chinesefortunetools.online/2027/rat/january/",
+          "https://chinesefortunetools.online/2027/tiger/april/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesefortunetools.online/2027/",
+          "https://chinesefortunetools.online/sitemap.xml/",
+          "https://chinesefortunetools.online/festival-countdown/",
+          "https://chinesefortunetools.online/data/festivals.json/",
+          "https://chinesefortunetools.online/data/tools.json/",
+          "https://chinesefortunetools.online/red-envelope-open/",
+          "https://chinesefortunetools.online/data/zodiac.json/"
+        ]
+      },
+      "site_name": "chinesefortunetools.online"
+    },
+    {
+      "url": "https://chinesefortunetools.com/",
+      "status": 200,
+      "title": "Free Chinese Zodiac, BaZi & Feng Shui Tools | ChineseFortuneTools",
+      "issues": [
+        "Images missing alt: 12"
+      ],
+      "sitemap": {
+        "ok": true,
+        "count": 217
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesefortunetools.com/feng-shui/basics/xuan-kong-flying-stars/",
+          "https://chinesefortunetools.com/feng-shui/basics/feng-shui-schools/",
+          "https://chinesefortunetools.com/feng-shui/home/unlucky-house-layouts/",
+          "https://chinesefortunetools.com/chinese-horoscope/2028/rabbit/",
+          "https://chinesefortunetools.com/feng-shui/modern/glass-curtain-wall-feng-shui/",
+          "https://chinesefortunetools.com/feng-shui/basics/mountain-star-water-star-reversed/",
+          "https://chinesefortunetools.com/feng-shui/office/tai-sui-business-feng-shui/",
+          "https://chinesefortunetools.com/feng-shui/wealth/door-threshold-feng-shui/",
+          "https://chinesefortunetools.com/2027/goat-babies/",
+          "https://chinesefortunetools.com/feng-shui/basics/feng-shui-directions/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesefortunetools.com/good-luck/companion/",
+          "https://chinesefortunetools.com/chinese-zodiac/dragon/",
+          "https://chinesefortunetools.com/chinese-zodiac/discover/",
+          "https://chinesefortunetools.com/chinese-zodiac/shadow-quiz/",
+          "https://chinesefortunetools.com/chinese-zodiac/tiger/",
+          "https://chinesefortunetools.com/chinese-zodiac/goat/",
+          "https://chinesefortunetools.com/widgets/",
+          "https://chinesefortunetools.com/zodiac-games/guess/",
+          "https://chinesefortunetools.com/face-reading/reading/",
+          "https://chinesefortunetools.com/chinese-zodiac/rabbit/"
+        ]
+      },
+      "site_name": "chinesefortunetools.com"
+    },
+    {
+      "url": "https://chinarules101.com/",
+      "status": 200,
+      "title": "China Rules 101 \u2014 Chinese Etiquette, Gifts & Customs for Foreigners",
+      "issues": [
+        "Images missing alt: 6"
+      ],
+      "sitemap": {
+        "ok": true,
+        "count": 356
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinarules101.com/customs/chinese-wedding-traditions-foreigners/",
+          "https://chinarules101.com/customs/lucky-foods-food-symbolism-in-china/",
+          "https://chinarules101.com/social/wechat-moments-etiquette-china/",
+          "https://chinarules101.com/business/reading-chinese-workplace-social-signals/",
+          "https://chinarules101.com/social/dont-speak-loudly-in-public/",
+          "https://chinarules101.com/business/principle-profit-chinese-business/",
+          "https://chinarules101.com/social/chinese-favor-repayment-guide/",
+          "https://chinarules101.com/tools/red-packet-calculator/",
+          "https://chinarules101.com/holidays/chinese-new-year-eve-dinner/",
+          "https://chinarules101.com/social/ktv-etiquette-non-drinkers-foreigners/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinarules101.com/sitemap.xml/"
+        ]
+      },
+      "site_name": "chinarules101.com"
+    },
+    {
+      "url": "https://chinesenamecraft.com/",
+      "status": 200,
+      "title": "Chinese Name Generator \u2014 Find Your Chinese Name | ChineseNameCraft",
+      "issues": [],
+      "sitemap": {
+        "ok": true,
+        "count": 975
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesenamecraft.com/name-meaning/\u8363/",
+          "https://chinesenamecraft.com/surnames/guan/",
+          "https://chinesenamecraft.com/names/steven/",
+          "https://chinesenamecraft.com/surnames/shi/",
+          "https://chinesenamecraft.com/surnames/guo/",
+          "https://chinesenamecraft.com/name-meaning/\u7d2b/",
+          "https://chinesenamecraft.com/names/mason/",
+          "https://chinesenamecraft.com/name-meaning/\u53ef/",
+          "https://chinesenamecraft.com/name-meaning/\u5f69/",
+          "https://chinesenamecraft.com/blog/twin-chinese-names-harmony-rules/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesenamecraft.com/sitemap.xml/"
+        ]
+      },
+      "site_name": "chinesenamecraft.com"
+    }
+  ]
+}
