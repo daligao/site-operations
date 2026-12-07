@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-07",
+  "sites": [
+    {
+      "url": "https://chinesefortunetools.online/",
+      "status": 200,
+      "title": "2027 Year of the Goat \u2014 Chinese Zodiac Fortune & Feng Shui Guide",
+      "issues": [],
+      "sitemap": {
+        "ok": true,
+        "count": 162
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesefortunetools.online/2027/dragon/february/",
+          "https://chinesefortunetools.online/2027/rooster/february/",
+          "https://chinesefortunetools.online/2027/rat/november/",
+          "https://chinesefortunetools.online/2027/dragon/january/",
+          "https://chinesefortunetools.online/2027/ox/july/",
+          "https://chinesefortunetools.online/2027/horse/july/",
+          "https://chinesefortunetools.online/2027/horse/september/",
+          "https://chinesefortunetools.online/2027/dog/april/",
+          "https://chinesefortunetools.online/2027/snake/april/",
+          "https://chinesefortunetools.online/2027/horse/june/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesefortunetools.online/red-envelope-open/",
+          "https://chinesefortunetools.online/sitemap.xml/",
+          "https://chinesefortunetools.online/data/tools.json/",
+          "https://chinesefortunetools.online/2027/",
+          "https://chinesefortunetools.online/festival-countdown/",
+          "https://chinesefortunetools.online/data/festivals.json/",
+          "https://chinesefortunetools.online/data/zodiac.json/"
+        ]
+      },
+      "site_name": "chinesefortunetools.online"
+    },
+    {
+      "url": "https://chinesefortunetools.com/",
+      "status": 200,
+      "title": "Free Chinese Zodiac, BaZi & Feng Shui Tools | ChineseFortuneTools",
+      "issues": [
+        "Images missing alt: 12"
+      ],
+      "sitemap": {
+        "ok": true,
+        "count": 217
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesefortunetools.com/feng-shui/home/bathroom-feng-shui-toilet-door/",
+          "https://chinesefortunetools.com/feng-shui/basics/feng-shui-directions/",
+          "https://chinesefortunetools.com/feng-shui/stories/beijing-imperial-city-feng-shui/",
+          "https://chinesefortunetools.com/feng-shui/stories/zeng-shiqiang-fortune-telling-principles/",
+          "https://chinesefortunetools.com/feng-shui/modern/computer-feng-shui/",
+          "https://chinesefortunetools.com/auspicious-dates/2027/business/",
+          "https://chinesefortunetools.com/feng-shui/objects/mirror-feng-shui-complete-guide/",
+          "https://chinesefortunetools.com/feng-shui/basics/",
+          "https://chinesefortunetools.com/feng-shui/modern/living-near-highway-feng-shui/",
+          "https://chinesefortunetools.com/feng-shui/wealth/six-objects-wealth-energy-placement/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesefortunetools.com/zodiac-games/guess/",
+          "https://chinesefortunetools.com/chinese-zodiac/rat/",
+          "https://chinesefortunetools.com/terms/",
+          "https://chinesefortunetools.com/zodiac-games/stars/",
+          "https://chinesefortunetools.com/zodiac-games/season/",
+          "https://chinesefortunetools.com/chinese-zodiac/monkey/",
+          "https://chinesefortunetools.com/chinese-zodiac/rooster/",
+          "https://chinesefortunetools.com/chinese-zodiac/ox/",
+          "https://chinesefortunetools.com/chinese-zodiac/snake/",
+          "https://chinesefortunetools.com/chinese-zodiac/pig/"
+        ]
+      },
+      "site_name": "chinesefortunetools.com"
+    },
+    {
+      "url": "https://chinarules101.com/",
+      "status": 500,
+      "issues": [
+        "HTTP 500"
+      ],
+      "sitemap": {
+        "ok": false,
+        "status": 500
+      },
+      "orphans": {
+        "orphans_in_sitemap": [],
+        "linked_missing_from_sitemap": []
+      },
+      "site_name": "chinarules101.com"
+    },
+    {
+      "url": "https://chinesenamecraft.com/",
+      "status": 200,
+      "title": "Chinese Name Generator \u2014 Find Your Chinese Name | ChineseNameCraft",
+      "issues": [],
+      "sitemap": {
+        "ok": true,
+        "count": 975
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesenamecraft.com/name-meaning/\u82cf/",
+          "https://chinesenamecraft.com/names/elijah/",
+          "https://chinesenamecraft.com/names/bradley/",
+          "https://chinesenamecraft.com/names/henry/",
+          "https://chinesenamecraft.com/names/lucas/",
+          "https://chinesenamecraft.com/name-meaning/\u6977/",
+          "https://chinesenamecraft.com/blog/five-standards-good-chinese-name/",
+          "https://chinesenamecraft.com/name-meaning/\u7984/",
+          "https://chinesenamecraft.com/your-name-in-china/ruby/",
+          "https://chinesenamecraft.com/chinese-name-for/dutch/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesenamecraft.com/sitemap.xml/"
+        ]
+      },
+      "site_name": "chinesenamecraft.com"
+    }
+  ]
+}
