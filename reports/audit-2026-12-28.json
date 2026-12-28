@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-28",
+  "sites": [
+    {
+      "url": "https://chinesefortunetools.online/",
+      "status": 200,
+      "title": "2027 Year of the Goat \u2014 Chinese Zodiac Fortune & Feng Shui Guide",
+      "issues": [],
+      "sitemap": {
+        "ok": true,
+        "count": 164
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesefortunetools.online/2027/snake/november/",
+          "https://chinesefortunetools.online/2027/dog/february/",
+          "https://chinesefortunetools.online/2027/goat/april/",
+          "https://chinesefortunetools.online/2027/dragon/january/",
+          "https://chinesefortunetools.online/2027/goat/july/",
+          "https://chinesefortunetools.online/2027/tiger/december/",
+          "https://chinesefortunetools.online/2027/dragon/september/",
+          "https://chinesefortunetools.online/2027/ox/march/",
+          "https://chinesefortunetools.online/2027/rat/may/",
+          "https://chinesefortunetools.online/learn/chinese-zodiac-element-birth-year/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesefortunetools.online/2027/",
+          "https://chinesefortunetools.online/festival-countdown/",
+          "https://chinesefortunetools.online/red-envelope-open/",
+          "https://chinesefortunetools.online/data/tools.json/",
+          "https://chinesefortunetools.online/data/zodiac.json/",
+          "https://chinesefortunetools.online/sitemap.xml/",
+          "https://chinesefortunetools.online/data/festivals.json/"
+        ]
+      },
+      "site_name": "chinesefortunetools.online"
+    },
+    {
+      "url": "https://chinesefortunetools.com/",
+      "status": 403,
+      "issues": [
+        "HTTP 403"
+      ],
+      "sitemap": {
+        "ok": false,
+        "status": 403
+      },
+      "orphans": {
+        "orphans_in_sitemap": [],
+        "linked_missing_from_sitemap": []
+      },
+      "site_name": "chinesefortunetools.com"
+    },
+    {
+      "url": "https://chinarules101.com/",
+      "status": 200,
+      "title": "China Rules 101 \u2014 Chinese Etiquette, Gifts & Customs for Foreigners",
+      "issues": [
+        "Images missing alt: 13"
+      ],
+      "sitemap": {
+        "ok": true,
+        "count": 412
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinarules101.com/holidays/mid-autumn-home-dinner/",
+          "https://chinarules101.com/business/chinese-workplace-newcomer-integration/",
+          "https://chinarules101.com/customs/chinese-humor-guide/",
+          "https://chinarules101.com/business/hosting-chinese-business-visitors-china/",
+          "https://chinarules101.com/business/avoid-being-easy-target-china/",
+          "https://chinarules101.com/customs/lucky-foods-food-symbolism-in-china/",
+          "https://chinarules101.com/etiquette/dont-lean-on-doorframe/",
+          "https://chinarules101.com/holidays/chinese-new-year-eve-dinner/",
+          "https://chinarules101.com/business/giving-face-chinese-negotiations/",
+          "https://chinarules101.com/social/dont-take-small-advantages/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinarules101.com/Chinese-Address-Finder.php/",
+          "https://chinarules101.com/sitemap.xml/",
+          "https://chinarules101.com/WeChat-Reply-Generator.php/",
+          "https://chinarules101.com/Chinese-Conversation-Simulator.php/"
+        ]
+      },
+      "site_name": "chinarules101.com"
+    },
+    {
+      "url": "https://chinesenamecraft.com/",
+      "status": 200,
+      "title": "Chinese Name Generator \u2014 Find Your Chinese Name | ChineseNameCraft",
+      "issues": [],
+      "sitemap": {
+        "ok": true,
+        "count": 975
+      },
+      "orphans": {
+        "orphans_in_sitemap": [
+          "https://chinesenamecraft.com/surnames/hao/",
+          "https://chinesenamecraft.com/names/stephen/",
+          "https://chinesenamecraft.com/celebrity-chinese-names/william-shakespeare/",
+          "https://chinesenamecraft.com/name-meaning/\u78ca/",
+          "https://chinesenamecraft.com/names/florence/",
+          "https://chinesenamecraft.com/name-meaning/\u798f/",
+          "https://chinesenamecraft.com/name-meaning/\u8299/",
+          "https://chinesenamecraft.com/name-meaning/\u5f69/",
+          "https://chinesenamecraft.com/celebrity-chinese-names/muhammad-ali/",
+          "https://chinesenamecraft.com/names/yuki/"
+        ],
+        "linked_missing_from_sitemap": [
+          "https://chinesenamecraft.com/sitemap.xml/"
+        ]
+      },
+      "site_name": "chinesenamecraft.com"
+    }
+  ]
+}
